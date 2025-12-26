@@ -4,7 +4,7 @@
   "description": "Proyecto de Web Server para curso de NodeJS",
   "license": "ISC",
   "author": "Diodoro Santiesteban",
-  "type": "commonjs",
+  "type": "module",
   "main": "src/app.js",
   "scripts": {
     "dev": "nodemon src/app.js"

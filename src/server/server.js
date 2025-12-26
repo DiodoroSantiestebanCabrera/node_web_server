@@ -1,9 +1,12 @@
-const express = require('express');
+// const express = require('express');
+import express  from 'express'
+
 // para leer nuestras carpetas que tenemos (path es propio de node)
-const path = require('path');
+// const path = require('path');
+import path from 'path'
 
 
-const startServer = (options) => {
+export const startServer = (options) => {
     const { port, public_path = 'public' } = options
     
     const app = express();
@@ -24,7 +27,3 @@ const startServer = (options) => {
     })
 }
 
-
-module.exports = {
-    startServer
-}
